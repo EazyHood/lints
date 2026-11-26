@@ -125,42 +125,42 @@ Here is the result of linting XMIRs:
 <!-- benchmark_begin -->
 ```text
 Input: com/sun/jna/PointerType.class (S source)
-Lint time: 13s (13197 ms)
+Lint time: 8s (8073 ms)
 
 Input: com/sun/jna/Memory.class (M source)
-Lint time: 8s (8163 ms)
+Lint time: 6s (5743 ms)
 
 Input: com/sun/jna/Pointer.class (L source)
-Lint time: 12s (12077 ms)
+Lint time: 8s (7632 ms)
 
 Input: com/sun/jna/Structure.class (XL source)
-Lint time: 17s (16619 ms)
+Lint time: 11s (11122 ms)
 
 Input: org/apache/hadoop/hdfs/server/namenode/FSNamesystem.class (XXL source)
-Lint time: 1min (60920 ms)
+Lint time: 39s (39170 ms)
 
 
 
-application-without-as-attributes (XXL) (3117 ms)
-too-deep-object (XXL) (1825 ms)
-duplicate-as-attribute (XXL) (1633 ms)
-object-has-data (XXL) (1442 ms)
-line-is-absent (XXL) (1133 ms)
-empty-object (XXL) (1114 ms)
-redundant-object (XXL) (1081 ms)
-compound-name (XXL) (1010 ms)
-unit-test-is-not-verb (XXL) (996 ms)
-reserved-name (XXL) (993 ms)
-incorrect-bytes-format (XXL) (922 ms)
-invalid-name-notation (XXL) (921 ms)
-unit-test-without-phi (XXL) (717 ms)
-unit-test-missing (XXL) (701 ms)
-incorrect-test-object-name (XXL) (695 ms)
-wrong-test-order (XXL) (607 ms)
+application-without-as-attributes (XXL) (1818 ms)
+too-deep-object (XXL) (1168 ms)
+duplicate-as-attribute (XXL) (1045 ms)
+object-has-data (XXL) (865 ms)
+reserved-name (XXL) (841 ms)
+unit-test-is-not-verb (XXL) (755 ms)
+redundant-object (XXL) (693 ms)
+line-is-absent (XXL) (686 ms)
+empty-object (XXL) (674 ms)
+incorrect-bytes-format (XXL) (654 ms)
+compound-name (XXL) (628 ms)
+invalid-name-notation (XXL) (498 ms)
+anonymous-formation (XXL) (407 ms)
+phi-is-not-first (XXL) (396 ms)
+wrong-test-order (XXL) (388 ms)
+unit-test-missing (XXL) (384 ms)
 ```
 
 The results were calculated in [this GHA job][benchmark-gha]
-on 2026-11-25 at 05:13,
+on 2026-11-26 at 13:00,
 on Linux with 4 CPUs.
 <!-- benchmark_end -->
 
@@ -193,4 +193,4 @@ just install it and make sure it's in your `PATH`
 
 [XMIR]: https://news.eolang.org/2022-11-25-xmir-guide.html
 [EO]: https://www.eolang.org
-[benchmark-gha]: https://github.com/objectionary/lints/actions/runs/45549921648
+[benchmark-gha]: https://github.com/objectionary/lints/actions/runs/45824622579
